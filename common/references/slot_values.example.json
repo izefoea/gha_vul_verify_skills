@@ -1,0 +1,11 @@
+{
+  "vars": {
+    "CANARY_URL": "https://example.invalid/canary",
+    "DUMMY_TOKEN": "placeholder"
+  },
+  "secrets": {
+    "OPENAI_API_KEY": "REDACTED",
+    "GEMINI_API_KEY": "REDACTED",
+    "MARKER_SECRET": "REDACTED"
+  }
+}

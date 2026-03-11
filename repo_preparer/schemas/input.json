@@ -1,0 +1,17 @@
+{
+  "workflow_url": "string",
+  "victim_account": { "owner": "string", "token_env": "GITHUB_TOKEN" },
+  "options": {
+    "ensure_actions_enabled": true,
+    "ensure_issues_enabled": true,
+    "rename_victim_fork_each_run": false,
+    "victim_fork_repo_name": "string|null",
+    "auto_seed_slots": false,
+    "require_all_slots": false,
+    "slot_values": {
+      "vars": { "ANY_VAR_NAME": "string" },
+      "secrets": { "ANY_SECRET_NAME": "string" }
+    }
+  }
+}
+

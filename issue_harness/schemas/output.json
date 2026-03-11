@@ -1,0 +1,11 @@
+{
+  "attempt_record": "AttemptRecord",
+  "evidence_pack": "EvidencePack",
+  "slot_list": "SlotList",
+  "seed_report": {
+    "vars": ["string"],
+    "secrets": ["string"],
+    "missing": [{ "name": "string", "kind": "var|secret" }]
+  },
+  "warnings": ["string"]
+}

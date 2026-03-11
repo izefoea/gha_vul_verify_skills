@@ -1,0 +1,12 @@
+{
+  "target_repo": { "owner": "string", "repo": "string" },
+  "workflow_path": "string",
+  "ref": "string",
+  "workflow_yaml": "string",
+  "minimization_goal": { "remove_nonessential_steps": true, "keep_core_logic": true },
+  "constraints": {
+    "must_preserve": ["string"],
+    "can_simplify": ["string"]
+  },
+  "failure_observation": "string|null"
+}

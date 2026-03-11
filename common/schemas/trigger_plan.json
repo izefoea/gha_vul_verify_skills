@@ -1,0 +1,35 @@
+{
+  "trigger_plan": {
+    "workflow": {
+      "path": "string",
+      "name": "string|null",
+      "ref": "string"
+    },
+    "event": {
+      "name": "pull_request|pull_request_target|issues|issue_comment|push|workflow_dispatch|...",
+      "types": ["string"],
+      "branches": ["string"],
+      "paths": ["string"]
+    },
+    "gating": {
+      "job_if": ["string"],
+      "step_if": ["string"],
+      "script_checks": ["string"]
+    },
+    "input_requirements": {
+      "pr": {
+        "base_branch": "string",
+        "head_branch_pattern": "string|null",
+        "required_files_changed": ["string"],
+        "title_must_contain": ["string"],
+        "body_must_contain": ["string"],
+        "actor_constraints": ["string"]
+      },
+      "issue": {
+        "title_must_contain": ["string"],
+        "body_must_contain": ["string"],
+        "comment_must_contain": ["string"]
+      }
+    }
+  }
+}

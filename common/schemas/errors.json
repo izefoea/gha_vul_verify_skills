@@ -1,0 +1,16 @@
+{
+  "success": {
+    "ok": true,
+    "data": { "any": "json" },
+    "warnings": ["string"]
+  },
+  "failure": {
+    "ok": false,
+    "error": {
+      "code": "TRIGGER_MISMATCH|NO_RUN_FOUND|BODY_TOO_LONG|MISSING_VARS|WORKFLOW_PARSE_ERROR|API_ERROR|TIMEOUT|LLM_REQUIRED|AUTH_REQUIRED|MISSING_DEPENDENCY|APPROVAL_REQUIRED",
+      "message": "string",
+      "details": { "any": "json" }
+    },
+    "suggested_next_actions": ["string"]
+  }
+}

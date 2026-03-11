@@ -1,0 +1,7 @@
+{
+  "catalog": [
+    { "name": "CANARY_URL", "kind": "var", "risk": "low", "usage": "ssrf/exfil marker endpoint" },
+    { "name": "DUMMY_TOKEN", "kind": "var", "risk": "none", "usage": "placeholder for required inputs" },
+    { "name": "MARKER_SECRET", "kind": "secret", "risk": "none", "usage": "non-sensitive marker secret used only for grep" }
+  ]
+}

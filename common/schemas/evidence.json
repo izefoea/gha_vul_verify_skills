@@ -1,0 +1,14 @@
+{
+  "evidence_spec": {
+    "marker_format": "string",
+    "success_signals": [
+      { "kind": "log_regex", "pattern": "string" },
+      { "kind": "artifact_exists", "name_regex": "string" },
+      { "kind": "file_written", "path": "string" }
+    ],
+    "negative_signals": [
+      { "kind": "log_regex", "pattern": "string", "meaning": "string" }
+    ],
+    "must_capture": ["run_url", "jobs_summary", "logs_snippet"]
+  }
+}

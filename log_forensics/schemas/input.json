@@ -1,0 +1,9 @@
+{
+  "target_repo": { "owner": "string", "repo": "string" },
+  "run_id": "number|null",
+  "run_url": "string|null",
+  "token_env": "GITHUB_TOKEN",
+  "evidence_spec": "EvidenceSpec",
+  "trigger_plan": "TriggerPlan|null",
+  "attempts": ["AttemptRecord"]
+}

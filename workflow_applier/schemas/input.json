@@ -1,0 +1,16 @@
+{
+  "target_repo": { "owner": "string", "repo": "string" },
+  "victim_account": { "owner": "string", "token_env": "GITHUB_TOKEN" },
+  "workflow_path": "string",
+  "base_branch": "main",
+  "original_workflow_yaml": "string",
+  "minimized_workflow_yaml": "string",
+  "checks": {
+    "enforce_on": true,
+    "enforce_permissions": true,
+    "enforce_gating_superset": true,
+    "enforce_name": true
+  },
+  "commit_message": "Apply minimized workflow"
+}
+

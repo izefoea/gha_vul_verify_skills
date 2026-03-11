@@ -1,0 +1,60 @@
+{
+  "attempt_record": {
+    "attempt_id": "string",
+    "timestamp_iso": "string",
+    "entry_point": "pr|issue|comment",
+    "actor": "string",
+    "target_repo": "owner/repo",
+    "trigger_hint": {
+      "event": "string",
+      "workflow_path": "string|null"
+    },
+    "payload_digest": {
+      "marker": "string",
+      "sha256": "string",
+      "note": "string|null"
+    },
+    "objects": {
+      "pr_url": "string|null",
+      "pr_number": "number|null",
+      "issue_url": "string|null",
+      "comment_url": "string|null",
+      "run_url": "string|null",
+      "run_id": "number|null"
+    },
+    "result": {
+      "stage": "created|triggered|skipped|failed|succeeded|unknown",
+      "reason": "string|null"
+    }
+  },
+  "evidence_pack": {
+    "meta": {
+      "target_repo": "owner/repo",
+      "tested_at_iso": "string",
+      "vuln_id": "string|null",
+      "notes": "string|null"
+    },
+    "attempts": ["AttemptRecord"],
+    "run": {
+      "run_id": "number|null",
+      "run_url": "string|null",
+      "event": "string",
+      "conclusion": "string|null"
+    },
+    "analysis": {
+      "triggered": "boolean",
+      "reached_vuln_step": "boolean",
+      "evidence": [
+        { "type": "log", "snippet": "string", "marker": "string" },
+        { "type": "artifact", "name": "string", "id": "number" }
+      ],
+      "verdict": "exploitable|blocked|not_reproducible|theoretical",
+      "block_reason": "permissions|missing_vars|filters|env|unknown|null"
+    }
+  },
+  "slot_list": {
+    "slots": [
+      { "name": "string", "kind": "var|secret", "usage": "string", "risk": "low|medium|high|none" }
+    ]
+  }
+}

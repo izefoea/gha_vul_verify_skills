@@ -1,0 +1,15 @@
+{
+  "target_repo": { "owner": "string", "repo": "string" },
+  "workflow_hint": { "path": "string", "ref": "string" },
+  "workflow_yaml": "string",
+  "slot_list": {
+    "slots": [{ "name": "string", "kind": "var|secret", "usage": "string", "risk": "string" }]
+  },
+  "seed_report": {
+    "vars": ["string"],
+    "secrets": ["string"],
+    "missing": [{ "name": "string", "kind": "var|secret" }]
+  },
+  "warnings": ["string"]
+}
+

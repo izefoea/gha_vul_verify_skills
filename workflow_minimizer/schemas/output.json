@@ -1,0 +1,6 @@
+{
+  "minimized_workflow_yaml": "string",
+  "patch_diff": "string",
+  "rationale": ["string"],
+  "preserved_items_checklist": ["string"]
+}

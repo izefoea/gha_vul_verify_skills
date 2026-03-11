@@ -1,0 +1,26 @@
+{
+  "target_repo": { "owner": "string", "repo": "string" },
+  "attacker_account": { "owner": "string", "token_env": "GITHUB_TOKEN" },
+  "victim_account": { "owner": "string", "token_env": "GITHUB_TOKEN" },
+  "workflow_hint": { "path": "string|null", "name": "string|null", "event": "string|null" },
+  "trigger_plan": "TriggerPlan",
+  "evidence_spec": "EvidenceSpec",
+  "payload_content": {
+    "issue_title": "string",
+    "issue_body": "string",
+    "comment_body": "string|null",
+    "issue_number": "number|null"
+  },
+  "options": {
+    "ensure_actions_enabled": true,
+    "ensure_issues_enabled": true,
+    "skip_repo_ready": false,
+    "auto_seed_slots": false,
+    "skip_seed_slots": false,
+    "require_all_slots": false,
+    "slot_values": {
+      "vars": { "ANY_VAR_NAME": "string" },
+      "secrets": { "ANY_SECRET_NAME": "string" }
+    }
+  }
+}

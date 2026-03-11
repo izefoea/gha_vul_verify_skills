@@ -1,0 +1,14 @@
+{
+  "applied": true,
+  "commit_sha": "string",
+  "patch_diff": "string",
+  "checks_summary": {
+    "on_unchanged": "boolean",
+    "permissions_unchanged": "boolean",
+    "gating_superset": "boolean",
+    "name_unchanged": "boolean",
+    "warnings": ["string"]
+  },
+  "warnings": ["string"]
+}
+

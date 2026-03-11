@@ -1,0 +1,5 @@
+{
+  "evidence_pack": "EvidencePack",
+  "jobs_summary": { "jobs": ["string"] },
+  "warnings": ["string"]
+}
